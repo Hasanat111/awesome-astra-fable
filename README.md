@@ -4,7 +4,7 @@
 
 Curated by **Abul Hasanat**. 4,565 demos, 3,505 with a video. Every entry credits its creator and links to their original post.
 
-**Browse them with video previews, search and filters: [YOUR-USERNAME.github.io/awesome-astra-fable](https://YOUR-USERNAME.github.io/awesome-astra-fable)**
+**Browse them with video previews, search and filters: [hasanat111.github.io/awesome-astra-fable](https://hasanat111.github.io/awesome-astra-fable)**
 
 Demos are claims by their creators. Many are single tests and have not been verified. Check the note on each before you rely on one.
 

@@ -6,7 +6,7 @@ from collections import defaultdict, Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://YOUR-USERNAME.github.io/awesome-astra-fable"   # replace YOUR-USERNAME with your GitHub name
+SITE = "https://hasanat111.github.io/awesome-astra-fable"   # replace hasanat111 with your GitHub name
 OWNER = "Abul Hasanat"
 LINKEDIN = ""                                        # your LinkedIn profile URL
 TOP_PER_TOPIC = 6
