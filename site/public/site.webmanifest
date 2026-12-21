@@ -1,0 +1,20 @@
+{
+  "name": "GPT-6.3 Astra and Claude Fable 5.2",
+  "short_name": "GPT-6.3 Astra and Claude Fable 5.2",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f1ec",
+  "theme_color": "#a8381f",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

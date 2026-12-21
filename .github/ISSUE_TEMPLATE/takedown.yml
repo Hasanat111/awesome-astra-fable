@@ -1,0 +1,16 @@
+name: Takedown or correction
+description: You made a demo listed here and want it changed or removed
+title: "Takedown or correction: "
+labels: ["takedown"]
+body:
+  - type: input
+    id: link
+    attributes: {label: Link to the entry or your original post}
+    validations: {required: true}
+  - type: dropdown
+    id: what
+    attributes: {label: What do you need?, options: [Remove it, Fix the description, Fix the credit]}
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes: {label: Details}

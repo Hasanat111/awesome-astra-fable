@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{BRAND}} | {{TAGLINE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="referrer" content="no-referrer">
+<meta name="author" content="{{OWNER}}">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta name="theme-color" content="#f4f1ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151311" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{BRAND}}">
+<meta property="og:title" content="{{BRAND}} | {{TAGLINE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{SITE_URL}}/">
+<meta property="og:image" content="{{SITE_URL}}/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{BRAND}} | {{TAGLINE}}">
+<meta name="twitter:description" content="{{DESCRIPTION}}">
+<meta name="twitter:image" content="{{SITE_URL}}/assets/img/og.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/demos.json" as="fetch" crossorigin>
+<link rel="preconnect" href="https://pbs.twimg.com" crossorigin>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/js/theme.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"{{SITE_URL}}/#site","url":"{{SITE_URL}}/","name":"{{BRAND}}","description":"{{DESCRIPTION}}","inLanguage":"en","publisher":{"@id":"{{SITE_URL}}/#owner"}},
+{"@type":"Person","@id":"{{SITE_URL}}/#owner","name":"{{OWNER}}","sameAs":{{LINKEDIN_JSONLD}}}]}</script>
+</head>
+<body>
+<a class="skip" href="#browse">Skip to the demos</a>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="brand" href="./" aria-label="{{BRAND}}, home">
+      <img class="brand__mark" src="assets/img/logo-mark.svg" width="40" height="40" alt="">
+      <span class="brand__word"><span>Astra 6.3</span> <em>&amp;</em> <span>Fable 5.2</span></span>
+    </a>
+    <a class="top__cur" href="#about" aria-label="Curated by {{OWNER}}"><span class="avatar" aria-hidden="true">{{INITIALS}}</span><span class="top__cur__t">Curated by <strong>{{OWNER}}</strong></span></a>
+    <nav class="top__nav" aria-label="Main">
+      <a href="#browse" class="top__link">Browse</a>
+      <a href="#about" class="top__link">About</a>
+      <a class="btn btn--ghost btn--sm js-linkedin" href="{{LINKEDIN}}" target="_blank" rel="noopener" hidden>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5z"/></svg>
+        <span>{{OWNER}}</span>
+      </a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__main">
+      <div class="byline">
+        <span class="avatar avatar--xl" aria-hidden="true">{{INITIALS}}</span>
+        <span class="byline__t"><small>Curated by</small><strong>{{OWNER}}</strong></span>
+        <a class="btn btn--ghost btn--sm js-linkedin" href="{{LINKEDIN}}" target="_blank" rel="noopener" hidden>Connect on LinkedIn</a>
+      </div>
+      <h1 class="hero__title"><span class="t1">GPT-6.3 Astra</span><span class="amp">and</span><span class="t2">Claude Fable 5.2</span></h1>
+      <p class="hero__lead">Real demo videos of what they can do, collected from creators on X and the web. <span class="js-total">{{TOTAL}}</span> demos, each with the creator's own video and credit. Search by what you have, like a photo, a voice note or a messy spreadsheet.</p>
+
+      <form class="search" id="searchForm" role="search" autocomplete="off">
+        <svg class="search__ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <label class="sr" for="q">Search demos</label>
+        <input id="q" class="search__in" type="search" placeholder="Search, for example &quot;fix my photo&quot;" enterkeyhint="search" spellcheck="false">
+        <kbd class="search__kbd" aria-hidden="true">/</kbd>
+      </form>
+      <div class="quick" id="quick" aria-label="Quick searches"></div>
+      <dl class="stats">
+        <div><dt>Demos</dt><dd class="js-total">{{TOTAL}}</dd></div>
+        <div><dt>With video</dt><dd>{{VIDEOS}}</dd></div>
+        <div><dt>Topics</dt><dd id="statTopics">23</dd></div>
+        <div><dt>Models</dt><dd id="statModels">4</dd></div>
+      </dl>
+    </div>
+    <div class="cover" aria-hidden="true">
+      <div class="cover__card cover__card--a"><span class="cover__logo">{{SVG_OPENAI}}</span><strong>GPT-6.3 Astra</strong><small>OpenAI</small><em>{{N_ASTRA}} demos</em></div>
+      <div class="cover__card cover__card--b"><span class="cover__logo">{{SVG_CLAUDE}}</span><strong>Claude Fable 5.2</strong><small>Anthropic</small><em>{{N_FABLE}} demos</em></div>
+      <div class="cover__play"><svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="models" id="models" aria-labelledby="modelsH" hidden>
+  <div class="wrap">
+    <p class="eyebrow">The models</p>
+    <h2 id="modelsH">Every model in the library, and what it was shown doing</h2>
+    <p class="models__lead">Model names are the exact versions the demo creators named. The bars show what each one was most often shown doing in this library, counted from the demos below.</p>
+    <div class="models__grid" id="modelsGrid"></div>
+    <p class="models__fine">Model names and logos belong to OpenAI, Anthropic and Google. This library is independent and not affiliated with them.</p>
+  </div>
+</section>
+
+<section class="rail" id="rail" aria-labelledby="railH" hidden>
+  <div class="wrap">
+    <div class="rail__head">
+      <h2 id="railH">Most watched</h2>
+      <div class="rail__btns">
+        <button class="icon-btn" type="button" id="railPrev" aria-label="Scroll left">&#8592;</button>
+        <button class="icon-btn" type="button" id="railNext" aria-label="Scroll right">&#8594;</button>
+      </div>
+    </div>
+  </div>
+  <div class="rail__track" id="railTrack" tabindex="0" aria-label="Most watched demos"></div>
+</section>
+
+<main class="wrap browse" id="browse" tabindex="-1">
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="filters" id="filters" aria-label="Filters">
+    <div class="filters__head">
+      <h2>Filters</h2>
+      <button class="link" type="button" id="clearAll">Clear all</button>
+      <button class="icon-btn filters__close" type="button" id="filtersClose" aria-label="Close filters">&#10005;</button>
+    </div>
+    <div class="filters__body" id="filtersBody"></div>
+    <div class="filters__foot"><button class="btn btn--primary btn--block" type="button" id="filtersApply">Show <span id="applyCount">0</span> demos</button></div>
+  </aside>
+
+  <section class="results" aria-labelledby="resH">
+    <div class="results__bar">
+      <h2 id="resH" class="results__count" aria-live="polite"></h2>
+      <div class="results__tools">
+        <button class="btn btn--ghost btn--sm filters__open" type="button" id="filtersOpen">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Filters <span class="count-pill" id="filterPill" hidden></span>
+        </button>
+        <label class="select"><span class="sr">Sort by</span>
+          <select id="sort">
+            <option value="new">Newest</option>
+            <option value="views">Most viewed</option>
+            <option value="likes">Most liked</option>
+            <option value="az">A to Z</option>
+            <option value="rel">Best match</option>
+          </select>
+        </label>
+        <div class="seg" role="group" aria-label="Card size">
+          <button type="button" data-size="s" aria-label="Small cards" title="Small cards"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 3h4v4H3zm7 0h4v4h-4zm7 0h4v4h-4zM3 10h4v4H3zm7 0h4v4h-4zm7 0h4v4h-4zM3 17h4v4H3zm7 0h4v4h-4zm7 0h4v4h-4z"/></svg></button>
+          <button type="button" data-size="m" aria-label="Medium cards" title="Medium cards"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg></button>
+          <button type="button" data-size="l" aria-label="Large cards" title="Large cards"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 3h18v8H3zm0 10h18v8H3z"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="colls" id="collRow" role="group" aria-label="Collections"></div>
+    <div class="chips" id="chips" aria-label="Active filters"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <div class="empty__art" aria-hidden="true"></div>
+      <h3>Nothing matches that yet</h3>
+      <p>Try fewer words, or remove a filter.</p>
+      <button class="btn btn--primary" type="button" id="emptyClear">Clear all filters</button>
+    </div>
+    <div class="more" id="more" hidden>
+      <button class="btn btn--ghost" type="button" id="moreBtn">Show more</button>
+    </div>
+    <div class="loading" id="loading" role="status">Loading demos&hellip;</div>
+    <noscript><p class="noscript">This library needs JavaScript to search and play videos.</p></noscript>
+  </section>
+</main>
+
+<section class="about" id="about">
+  <div class="wrap about__in">
+    <div class="about__copy">
+      <p class="eyebrow">About this library</p>
+      <div class="curator curator--big"><span class="avatar avatar--lg" aria-hidden="true">{{INITIALS}}</span><span class="curator__t"><small>Curator</small><strong>{{OWNER}}</strong></span></div>
+      <h2>Made and kept up to date by {{OWNER}}</h2>
+      <p>I collect public demos of what the newest AI models can do, sort them by what you give the AI and what comes out, and keep adding new ones. Every demo credits the person who made it and links to their original post.</p>
+      <p>If you made one of these and want it changed or taken down, message me and I will sort it out the same day.</p>
+      <p class="about__cta">
+        <a class="btn btn--primary js-linkedin" href="{{LINKEDIN}}" target="_blank" rel="noopener" hidden>Connect on LinkedIn</a>
+        <a class="btn btn--ghost js-email" href="mailto:{{EMAIL}}" hidden>Email me</a>
+      </p>
+    </div>
+    <ol class="about__steps">
+      <li><strong>Pick what you have.</strong> A photo, a video, a voice note, a screen or just an idea.</li>
+      <li><strong>Hover to preview.</strong> Open any card to watch it full size and see what was asked.</li>
+      <li><strong>Go to the source.</strong> Open the creator's post, copy the video link, or save the clip.</li>
+    </ol>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p>&copy; {{YEAR}} {{OWNER}}. Curated and organised by {{OWNER}}.</p>
+    <p class="foot__small">Videos and posts belong to their creators and play from their original source on X. Extra demos are indexed from the open list <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra" target="_blank" rel="noopener">Awesome GPT-6.3 Astra</a> (CC0). Not affiliated with OpenAI, Anthropic or X. Demos are claims by their creators and have not all been verified.</p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="Back to top" hidden>&#8593;</button>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<dialog class="viewer" id="viewer" aria-labelledby="vTitle">
+  <div class="viewer__in">
+    <button class="icon-btn viewer__close" type="button" id="vClose" aria-label="Close">&#10005;</button>
+    <div class="viewer__media" id="vMedia">
+      <div class="viewer__stage" id="vStage"></div>
+      <button class="nav-btn nav-btn--prev" type="button" id="vPrev" aria-label="Previous demo">&#8592;</button>
+      <button class="nav-btn nav-btn--next" type="button" id="vNext" aria-label="Next demo">&#8594;</button>
+    </div>
+    <div class="viewer__info" id="vInfo">
+      <p class="viewer__crumb" id="vCrumb"></p>
+      <h2 class="viewer__title" id="vTitle"></h2>
+      <div class="tags" id="vTags"></div>
+      <dl class="facts" id="vFacts"></dl>
+      <p class="viewer__what" id="vWhat"></p>
+      <div id="vExtra"></div>
+      <div class="viewer__actions" id="vActions"></div>
+      <div class="viewer__by" id="vBy"></div>
+      <div class="viewer__more" id="vMore"></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

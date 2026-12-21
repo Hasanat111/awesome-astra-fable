@@ -1,0 +1,12 @@
+name: Check lists are up to date
+on: [push, pull_request]
+jobs:
+  lists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 tools/build_lists.py
+      - name: Fail if README or lists were not regenerated
+        run: git diff --exit-code README.md lists

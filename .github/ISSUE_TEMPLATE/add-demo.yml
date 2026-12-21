@@ -1,0 +1,25 @@
+name: Add a demo
+description: Suggest a demo of GPT-6.3 Astra or Claude Fable 5.2
+title: "Add: "
+labels: ["new demo"]
+body:
+  - type: input
+    id: link
+    attributes: {label: Link to the original post, placeholder: "https://x.com/name/status/..."}
+    validations: {required: true}
+  - type: dropdown
+    id: model
+    attributes:
+      label: Which model did the creator say they used?
+      options: [GPT-6.3 Astra, GPT-6.2 Astra, Claude Fable 5.2, Claude Opus 5.5, Other]
+    validations: {required: true}
+  - type: input
+    id: gave
+    attributes: {label: What was the AI given?, placeholder: "A silent video of someone talking"}
+  - type: textarea
+    id: did
+    attributes: {label: What did it do?, placeholder: "Read the lips and rebuilt 86% of the words"}
+    validations: {required: true}
+  - type: textarea
+    id: caveats
+    attributes: {label: Anything unverified or disputed?}

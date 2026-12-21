@@ -1,0 +1,133 @@
+# Engineering and hardware
+
+[Back to the list](../README.md) | 108 demos
+
+## Machines and how they work
+
+- [Explain how it was built in a breakdown video](https://x.com/DerekNee/status/2131771166012661948) - A 66-second breakdown video made by the model showing how the 1984 remake was built: a custom C++ rasterizer, a Metal renderer and 11 Blender scenes. (By Derek Nee; GPT-6.3 Astra; 43K views; video)
+- [Build a narrated explainer in 10 minutes](https://x.com/csaba_kissi/status/2132127806020546580) - A 48-second explainer on how a four-stroke engine works; the author says it was built in 10 minutes, narration included, with no third-party API. (By Csaba Kissi; GPT-6.3 Astra; 7K views; video)
+- [Generate its moving parts in real time](https://x.com/HaileyAILabs/status/2131599167936176226) - A 60-second world of mechanical life made in pure code, with details the author says are generated in real time. (By Hailey; GPT-6.3 Astra; 3K views; video)
+- [Animate it on a rainy dusk](https://x.com/teddyaisi/status/2131618478054662339) - A 20-second comparison on one Three.js WebGPU prompt for a rainy-dusk drawbridge with gears; the author says the 6.3 run took 46m50s and $13.73 on... (By Teddy; GPT-6.3 Astra; 3K views; video)
+- [Build a working model in CAD](https://x.com/amypretzel/status/2131640382660427815) - An 11-second clip of a working orrery, a clockwork model of the solar system, built inside text-to-cad. (By amy; GPT-6.3 Astra; 2K views; video)
+- [Blend it with shadow puppetry](https://x.com/laopai1990/status/2131556104899539152) - A 25-second pelican-on-a-bicycle clip, a mechanical pelican blended with Chinese shadow-puppet elements; the author says it was one shot. (By Patrick 老派; GPT-6.3 Astra; 1K views; video)
+- [Turn it into a mechanical eagle mid-song](https://x.com/gadi_neelesh/status/2131751614763692417) - A 30-second clip where a self-playing piano becomes a mechanical eagle without missing a note; the author says it was pure code with no image... (By Neelesh; GPT-6.3 Astra; 643 views; video)
+- [Animates it coming apart](https://x.com/Nyxera0x/status/2120518714743308542) - A game controller. (By @Nyxera0x; Claude Fable 5.2; video)
+- [Animates it in a cardboard town](https://x.com/ChrisGPT/status/2121343522318274958) - A wind-up toy. (By @ChrisGPT; Claude Fable 5.2; video)
+- [Builds one you can rev, with moving pistons and crank](https://x.com/andreysuperior/status/2123928682603430384) - A V8 engine. (By @andreysuperior; Claude Fable 5.2; video)
+- [Makes a model you can take apart](https://x.com/konstantinsaifo/status/2126074879992570105) - A military bridge layer. (By @konstantinsaifo; Claude Fable 5.2; video)
+- [Makes a reusable paper-shred animation](https://x.com/AmirMushich/status/2121339167800213934) - A shredder look. (By @AmirMushich; Claude Fable 5.2; video)
+- [Makes an engine teardown with a speed control](https://x.com/konstantinsaifo/status/2120518933103182193) - A famous spy plane. (By @konstantinsaifo; Claude Fable 5.2; video)
+- [Models it in Blender with working key presses](https://x.com/MrTacticalX/status/2120342453807157720) - A keyboard. (By @MrTacticalX; Claude Fable 5.2; video)
+- [Shows an exploded view of its parts](https://x.com/miles_mazy/status/2127747957340385589) - A tunnel boring machine. (By @miles_mazy; Claude Fable 5.2; video)
+- [Tests effects, mechanics and physics](https://x.com/techartist_/status/2119946891106394518) - Four machine ideas. (By @techartist_; Claude Fable 5.2; video)
+- [Animates a cutaway of how it works](https://x.com/renoiseai/status/2119963726329823358) - A jet engine. (By @renoiseai; Claude Fable 5.2)
+- [Animates the gear mechanism](https://x.com/MakeAI_CEO/status/2120357364838900108) - A calendar clock. (By @MakeAI_CEO; Claude Fable 5.2)
+- [Explains EUV lithography in 3D](https://x.com/miki_code/status/2120219010860019977) - A chip-making machine. (By @miki_code; Claude Fable 5.2)
+- [Lets you disassemble it to learn how it works](https://x.com/konstantinsaifo/status/2119941967136379334) - A nuclear reactor. (By @konstantinsaifo; Claude Fable 5.2)
+- [Makes a 3D turbine you can cut open and pull apart](https://x.com/cyril_remacle/status/2122048423528485116) - A water turbine. (By @cyril_remacle; Claude Fable 5.2)
+
+## Product and mechanical design
+
+- [Build it in Blender with working tracks and compactor](https://x.com/ChrisGPT/status/2131645663578653095) - A WALL·E model with 84 tread links, a working compactor and moving iris blades (24); the author cites 4K gravel scans and rust textures, and a $30 4K... (By Chris; GPT-6.3 Astra; 234K views; video)
+- [Run three agents as mechanics, magnetics and control team](https://x.com/irinatoxi/status/2131683537866600706) - A 64-second demo in which three agents cover mechanics, magnetics and control to simulate the work of a whole engineering team. (By Rina; GPT-6.3 Astra; 25K views; video)
+- [Pack 381,000 triangles into a 590 KB file](https://x.com/FiniYang/status/2131436404668612838) - A 24-second 3D piece in a single 590 KB offline file. (By Fini.Yang; GPT-6.3 Astra; 4K views; video)
+- [Sketch a mechanical engineering concept](https://x.com/shiqway92/status/2132120250367799752) - A 20-second concept of what mechanical engineering with the model could look like, starting from one photo of an old bearing. (By shiqway92; GPT-6.3 Astra; 3K views; video)
+- [Work through a dense hardware assembly](https://x.com/alexmichael/status/2131469868142928024) - A 25-second demo of Astra working through a dense hardware assembly, a folding flex circuit, connected to local CAD files. (By Alex; GPT-6.3 Astra; 2K views; video)
+- [Produce the full engineering drawing](https://x.com/alexmichael/status/2131469660067357008) - The model takes a 3D part and produces a complete engineering drawing with several views, hole callouts and tolerances. (By Alex; GPT-6.3 Astra; 2K views; video)
+- [Hand designs from one to the other automatically](https://x.com/AYUSHKUMAR82274/status/2131506682895487116) - A 25-second clip of the model automating the handoff from mechanical to electrical CAD and keeping a flexible board layout tied to the 3D design, per... (By Ayush; GPT-6.3 Astra; 806 views; video)
+- [Assemble it from 908 code-made parts](https://x.com/reinhart0413/status/2131777345513980415) - A 44-second EVA-01 scene made with Astra and the open-source ForgeAX engine from 908 procedural 3D parts, with custom WebGPU cel shading that looks... (By reinhart; GPT-6.3 Astra; 552 views; video)
+- [Save an engineer real time](https://x.com/AYUSHKUMAR82274/status/2131506023580262598) - A 17-second clip of mechanical engineering work done by the model; the author calls it a real time-saver and gives no further detail. (By Ayush; GPT-6.3 Astra; 498 views; video)
+- [Compare eight builds, solo and with helpers](https://x.com/FerdyFennec/status/2132057692382367876) - Eight runs building a gear mouse, at xHigh and Max, solo or with one to three sub-agents; the author finds three sub-agents especially good. (By Ferdy｜🐱💥🏢; GPT-6.3 Astra; 291 views; video)
+- [Experiments with building 3D parts](https://x.com/XRarchitect/status/2121336108370014266) - An asset toolkit. (By @XRarchitect; Claude Fable 5.2; video)
+- [Generates them with Blender scripts](https://x.com/ClaudeCode_love/status/2123396119745212693) - Mechanical parts. (By @ClaudeCode_love; Claude Fable 5.2; video)
+- [Refines its build over 229 rounds](https://x.com/jakemor/status/2122551786045059205) - A keyboard idea. (By @jakemor; Claude Fable 5.2; video)
+- [Rigs it automatically](https://x.com/zer0point_eth/status/2125190307129983265) - A character model. (By @zer0point_eth; Claude Fable 5.2; video)
+- [Designs a battery-free fan that was printed](https://x.com/davelee/status/2119981787325579398) - A 3D-printed fan idea. (By @davelee; Claude Fable 5.2)
+- [Models it for orbit](https://x.com/ilya_sb1/status/2119878436529246669) - A space data centre idea. (By @ilya_sb1; Claude Fable 5.2)
+- [RoverKit: a step-by-step guide to building a robot car, with a simulator](https://roverkit.vercel.app) - A wish to build a robot car. (Claude Fable 5.2)
+- [Scores far above earlier models on a CAD benchmark](https://www.anthropic.com/claude-fable-and-mythos-5-2) - CAD modelling tasks. (Claude Fable 5.2)
+
+## Simulators and software
+
+- [Run the usual finite element analysis steps](https://x.com/Rufuszone/status/2131537833487643107) - A 34-second test of the model on finite element analysis; the author says it followed the usual steps of pre-processing, meshing, solving and... (By Rufus; GPT-6.3 Astra; 19K views; video)
+- [Builds a flight simulator that computes lift and drag](https://x.com/lionel_mora/status/2120554787812860294) - Wing physics. (By @lionel_mora; Claude Fable 5.2; video)
+- [Builds a sailing simulator](https://x.com/maxt3chno/status/2121296570872107145) - A yacht. (By @maxt3chno; Claude Fable 5.2; video)
+- [Builds an interactive simulator of them](https://x.com/0xKapri/status/2122717552535085195) - Forty years of computers. (By @0xKapri; Claude Fable 5.2; video)
+- [Compares simulators in two tools](https://x.com/maxt3chno/status/2121714155757441227) - A water scene. (By @maxt3chno; Claude Fable 5.2; video)
+- [Lets you assemble the parts in 3D, step by step](https://x.com/Tetriss112/status/2120520587411935288) - A gaming PC budget. (By @Tetriss112; Claude Fable 5.2; video)
+- [Lets you walk in and sit at a machine](https://x.com/dfeinition/status/2120330644261589051) - A computer room. (By @dfeinition; Claude Fable 5.2; video)
+- [Operates Unreal Engine directly](https://x.com/_MaxBlade/status/2120109725740159390) - Four hours through a plugin. (By @_MaxBlade; Claude Fable 5.2; video)
+- [Runs a racing game on the newest web graphics](https://x.com/_satyam_ai/status/2123787482747764918) - A custom engine. (By @_satyam_ai; Claude Fable 5.2; video)
+- [Runs it at sixty frames a second](https://x.com/Motion_Viz/status/2119917699128086532) - A game build. (By @Motion_Viz; Claude Fable 5.2; video)
+- [Simulates cloth you can pull](https://x.com/hakimieiqbal/status/2120872262937305248) - A dressed character. (By @hakimieiqbal; Claude Fable 5.2; video)
+- [Simulates it in one continuous shot](https://x.com/elvar_official/status/2123037730233897060) - An airport. (By @elvar_official; Claude Fable 5.2; video)
+- [Simulates origami folds](https://x.com/ryoma_nakajima/status/2120052388434473233) - Paper folding. (By @ryoma_nakajima; Claude Fable 5.2; video)
+- [Turns it into a game engine](https://x.com/pleometric/status/2119973274402668852) - A graphics renderer. (By @pleometric; Claude Fable 5.2; video)
+- [Writes an open-world simulator in Rust](https://x.com/hakimieiqbal/status/2121938110762103246) - Flight. (By @hakimieiqbal; Claude Fable 5.2; video)
+- [Writes real drift physics and a mountain road](https://x.com/andreysuperior/status/2120666660130746458) - No assets. (By @andreysuperior; Claude Fable 5.2; video)
+- [Checks whether it round-trips correctly](https://x.com/allTheYud/status/2121360145921998877) - A freight price model. (By @allTheYud; Claude Fable 5.2)
+- [Writes a strong chess engine in Rust](https://x.com/deedydas/status/2126140365208224057) - No libraries. (By @deedydas; Claude Fable 5.2)
+
+## Cars, trains and vehicles
+
+- [Rebuild it stage by stage, better](https://x.com/NoirConseil/status/2130654049204600903) - A Christmas train under an aurora, rebuilt stage by stage with a better prompt after an earlier match-up with Claude Fable; the author says it took... (By Noir Conseil; GPT-6.3 Astra; 32K views; video)
+- [Build a Tokyo train station from one instruction](https://x.com/danikkk_wqs/status/2131799712676127208) - A Tokyo train station built from nothing in Three.js; the author says one instruction at max effort did it in under 30 minutes, first try, and the... (By Brucky; GPT-6.3 Astra; 15K views; video)
+- [Build the shot in code](https://x.com/adilinthewild/status/2131668873032401053) - A 23-second car shot with detailed paint, built entirely in code with Higgsfield, per the author. (By Adil Alimzhanov; GPT-6.3 Astra; 4K views; video)
+- [Recreate it in 3D](https://x.com/JJBondBuilds/status/2131798296448610461) - A 20-second recreation of the Spider-Man 2 train scene with Miles Morales from Into the Spider-Verse; the author says it is pure code. (By JJBond; GPT-6.3 Astra; 4K views; video)
+- [Model it from one short prompt](https://x.com/0chob/status/2131510805732774155) - Both models got a 16-second Three.js prompt for a red steam train on a snowy viaduct toward a mountain castle, shown side by side. (By Ochob; GPT-6.3 Astra; 4K views; video)
+- [Deliver it in 20 minutes](https://x.com/combatsheep/status/2131923294215643177) - A 30-second car chase in Blender; the author says a rough request and 20 minutes were enough, reusing two cars Astra had built earlier. (By ひつじ; GPT-6.3 Astra; 3K views; video)
+- [Stage the last train leaving](https://x.com/Jackson77li/status/2131969865795674217) - A 24-second 3D scene of a flooded station where the last train stops and a small yellow boat leaves; the author says it is under 1 MB and made with... (By Jackson li; GPT-6.3 Astra; 3K views; video)
+- [Remodel it in a second pass](https://x.com/0xTanlang/status/2131751172973400122) - A racing game. (By 贪狼; GPT-6.3 Astra; 2K views; video)
+- [Make the commercial directly](https://x.com/leonyann777/status/2131713325339918686) - A 60-second car commercial the author says came straight out of GPT-6.3 Astra; they argue carmakers could skip ad agencies. (By leon; GPT-6.3 Astra; 2K views; video)
+- [Model the car to match with a script](https://x.com/Aster_x0/status/2129563448249843851) - A Blender car modelled by Python script to match a six-view blueprint, compared with Opus 5.6; the author says Astra's took 53 minutes. (By Aster; GPT-6.3 Astra; 1K views; video)
+- [Animate it with sound and music](https://x.com/itnavi2022/status/2131946430701187417) - A 30-second steampunk video with sound and music: a grotesque train rushing through a tunnel; the author says it took 19 min 39 s and was built in... (By IT navi; GPT-6.3 Astra; 1K views; video)
+- [Animate the race](https://x.com/Flinzu/status/2129743630818775150) - Both models built a rally car racing through an autumn forest from the same task; the author says Astra took 12 minutes, and the post says Opus took... (By Flinzu; GPT-6.3 Astra; 1K views; video)
+- [Build them in 3D from one prompt](https://x.com/SamgreyAi/status/2131098250274824204) - A 17-second comparison where both models got the same prompt, car and scenes; the author says Astra's came out like a movie. (By Sam; GPT-6.3 Astra; 930 views; video)
+- [Recreate it in 3D](https://x.com/kekiustop/status/2132078105812672571) - A 3D scene recreating a train station in Japan, shown in a 48-second clip. (By Kekius Invictus; GPT-6.3 Astra; 813 views; video)
+- [Circle it with a camera from one line](https://x.com/GuntherWrite/status/2131526622432096632) - A 10-second Blender render of a car on a highway with the camera circling it, from a one-line prompt; the author says it also synthesized the V8... (By Gunther; GPT-6.3 Astra; 490 views; video)
+- [Models it in Blender](https://x.com/maxt3chno/status/2121603388009775599) - A classic muscle car. (By @maxt3chno; Claude Fable 5.2; video)
+
+## Circuit boards and chips
+
+- [Place the parts and route the traces](https://x.com/alexmichael/status/2131469768821502278) - A 12-second clip of GPT-6.3 Astra placing parts and routing traces on a circuit board, one of the slowest jobs in hardware design. (By Alex; GPT-6.3 Astra; 2K views; video)
+- [Lay out an eight-layer circuit board](https://x.com/AYUSHKUMAR82274/status/2131505523178791407) - A 12-second clip of the model laying out an eight-layer PCB for a processor and LPDDR4 memory; the post gives no more detail. (By Ayush; GPT-6.3 Astra; 1K views; video)
+- [Designs three electronic devices](https://x.com/kanavtwt/status/2119907987477422453) - A short prompt. (By @kanavtwt; Claude Fable 5.2; video)
+- [Generates electronic designs](https://x.com/zoedotai/status/2120015818696392844) - Device requirements. (By @zoedotai; Claude Fable 5.2; video)
+- [Produces circuit board, case and renders](https://x.com/adamdotnew/status/2120071630139621540) - A virtual pet idea. (By @adamdotnew; Claude Fable 5.2; video)
+- [Synthesises and routes it for an FPGA chip](https://x.com/irinatoxi/status/2120455512588210568) - A CPU design. (By @irinatoxi; Claude Fable 5.2; video)
+- [Three agents do it in under 8 hours](https://x.com/MrTacticalX/status/2121082861902070130) - A request to build a computer. (By @MrTacticalX; Claude Fable 5.2; video)
+- [Animates the board for a product video](https://x.com/sparklabhq/status/2119917375080521921) - A Raspberry Pi. (By @sparklabhq; Claude Fable 5.2)
+- [Breaks each of 2,242 transistors and maps what fails](https://x.com/slimer48484/status/2122231197409398920) - The 1971 Intel chip layout. (By @slimer48484; Claude Fable 5.2)
+- [Delivers manufacturing files in under a day with no electrical rework](https://www.anthropic.com/claude-fable-and-mythos-5-2) - The same board designs. (Claude Fable 5.2)
+- [Designs board, case and software for working devices](https://www.anthropic.com/research/claude-electronics-design) - One paragraph about a gadget. (Claude Fable 5.2)
+- [Designs the circuit board](https://x.com/seveibar/status/2119947341230907453) - A handheld Linux console brief. (By @seveibar; Claude Fable 5.2)
+- [Reads them and fixes the e-ink display problem](https://www.mindstudio.ai/blog/fable-5-2-real-world-coding-task) - A month of failed attempts at a screen driver. (Claude Fable 5.2)
+- [Routes the board for inspection before fabrication](https://x.com/cmonkey/status/2119975852977029365) - A circuit brief. (By @cmonkey; Claude Fable 5.2)
+- [Wi-Fi AI camera board with test firmware](https://x.com/seveibar/status/2131528530899140953) - A request for an AI camera board. (By @seveibar; GPT-6.3 Astra)
+
+## Scenes and other
+
+- [Claim that Astra unifies mechanical, electrical and simulation engineering work](https://x.com/adamdotnew/status/2131552297465581998) - A 17-second clip with the author's claim that GPT-6.3 Astra leads at physical engineering; the post doesn't say what the clip shows. (By adam; GPT-6.3 Astra; 123K views; video)
+- [Write its own renderer for millions of triangles](https://x.com/Michaelzsguo/status/2131867205138587722) - An 8-second clip; told not to use image or video models, the model wrote its own C++ software renderer with 2.58 million triangles on a laptop CPU,... (By Michael Guo; GPT-6.3 Astra; 17K views; video)
+- [Show gulls snatching bread](https://x.com/cagkankantarci/status/2131752683010670977) - A Bosphorus ferry scene with Maiden's Tower, the bridge and gulls snatching simit; the author says it took one sentence, no code and 15 minutes. (By Çağkan Kantarcı; GPT-6.3 Astra; 5K views; video)
+- [Let castles, bridges and rivers evolve by themselves](https://x.com/blueskylh1/status/2131648594050765156) - A procedural miniature of castles, houses, forest, bridges, river and ruins that evolves by itself and can be rotated and viewed up close, from... (By 蓝天bluesky; GPT-6.3 Astra; 3K views; video)
+- [Build every part in code](https://x.com/KanaWorks_AI/status/2131946503723950264) - A 24-second car chase over a bridge and salt lake; the author says the model built it all in code, with no 3D models or textures, in 30 minutes plus... (By KANA｜東京AI映像; GPT-6.3 Astra; 2K views; video)
+- [Make a one-minute sci-fi short](https://x.com/zhu185178/status/2131888346712646123) - A one-minute sci-fi animated short on a Chinese aerospace concept with a Hollywood-like look; the author says native 4K rendering demanded a lot of... (By Feicai; GPT-6.3 Astra; 2K views; video)
+- [Trace rays for 1.89 million polygons on a laptop](https://x.com/ikkou/status/2131803201221652537) - A 15-second 4K film with hardware ray tracing, about 1.89M polygons. (By HEAVEN ちゃん / ikkou ᯅ; GPT-6.3 Astra; 1K views; video)
+- [Fly through it in a render](https://x.com/positronx_/status/2131650792449003776) - A 60-second flight through an abandoned assembly and fuelling hall (MZK) in Kazakhstan, all rendered in Blender. (By Shubhu; GPT-6.3 Astra; 586 views; video)
+- [Apply itself to it](https://x.com/arianitg99/status/2131526702979289298) - A 63-second clip applying the model to structural engineering; the post gives no more detail. (By Arianit; GPT-6.3 Astra; 353 views; video)
+- [Zoom in until one chip fills the screen](https://x.com/Kisalay_/status/2131506990677721565) - A 65-second Three.js piece in which every element is generated by code; at 0:26 a single chip fills the screen. (By Kisalay; GPT-6.3 Astra; 346 views; video)
+- [Builds an interactive copy](https://x.com/JackyZhong0124/status/2122805963115958470) - A giant LED sphere. (By @JackyZhong0124; Claude Fable 5.2; video)
+- [Flies through them in one 3D shot](https://x.com/0x_fokki/status/2121641934884057288) - Decades of graphics cards. (By @0x_fokki; Claude Fable 5.2; video)
+- [Builds a zombie game in Unity](https://x.com/fe_yukichi/status/2121375714192814554) - A shared asset pipeline. (By @fe_yukichi; Claude Fable 5.2)
+- [Directs them to build a pop-up book](https://x.com/atomicagent_io/status/2119918110752846094) - Small local helpers. (By @atomicagent_io; Claude Fable 5.2)
+
+## Cars
+
+- [Identify passing cars and give Kelley Blue Book values](https://x.com/4KTV/status/2132308097544716538) - The same taxi video, reposted. (By @4KTV; GPT-6.3 Astra)
+- [Identify the car and show its estimated value, then add it to a garage](https://x.com/tropoFarmer/status/2132666530122916256) - A phone camera aimed at a parked car on a website. (By @tropoFarmer; GPT-6.3 Astra)
+- [Name each car and give its value](https://x.com/edzitron/status/2132628299872702467) - The same taxi video, quoted. (By @edzitron; GPT-6.3 Astra)
+- [Name the make and model of each car and give a Kelley Blue Book value](https://x.com/gavinpurcell/status/2132273031494197470) - A short video from a taxi window of passing cars. (By @gavinpurcell; GPT-6.3 Astra)
+- [Scan real cars, get estimated values and collect them](https://x.com/Dexerto/status/2132853302748483741) - The WAiNK IN PUBLIC car-scanning site. (By @Dexerto; GPT-6.3 Astra)
+- [Taxi video labelled by make, model and estimated value, plus other builds](https://x.com/OpenAIDevs/article/2132644775132020982) - OpenAI Devs community builds thread. (GPT-6.3 Astra)
+

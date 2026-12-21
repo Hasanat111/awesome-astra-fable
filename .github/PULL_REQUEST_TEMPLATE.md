@@ -1,0 +1,4 @@
+- [ ] I linked the creator's original post
+- [ ] The creator names the model they used
+- [ ] I ran `python3 tools/build_lists.py` and committed the changes
+- [ ] The description says what happened in plain words
